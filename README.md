@@ -5,6 +5,9 @@
 보완이 필요한 항목·근거·담당자 확인 질문을 보여주는 Streamlit 웹 앱입니다.
 
 > **외부 API 없이 100% 로컬에서 동작합니다.** 별도 승인·인터넷 연결 없이 사내망/노트북에서 실행됩니다.
+>
+> 🔗 **배포된 앱 (Streamlit Community Cloud):** https://inspection-audit-ai-4pv8igpfdtfhzfv4s5bhhw.streamlit.app/
+> · 저장소: https://github.com/jyc0124/inspection-audit-ai
 
 ---
 
